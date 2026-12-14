@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: Python Main Entry
+# key: ifmain
+# --
+def main() -> None:
+    ${1:pass}
+
+
+if __name__ == "__main__":
+    main()
+$0

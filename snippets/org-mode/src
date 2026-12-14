@@ -1,0 +1,7 @@
+# -*- mode: snippet -*-
+# name: Org Code Block
+# key: src
+# --
+#+begin_src ${1:bash}
+$0
+#+end_src

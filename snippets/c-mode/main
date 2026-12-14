@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: C main with argc/argv
+# key: main
+# --
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[]) {
+    $0
+    return EXIT_SUCCESS;
+}
