@@ -1,0 +1,35 @@
+# Installed packages and generated package quickstart cache
+elpa/
+package-quickstart.el
+package-quickstart.elc
+
+# Native-compiled and byte-compiled Emacs Lisp
+eln-cache/
+*.elc
+
+# Runtime state, history, backups, and auto-saves
+var/
+auto-save-list/
+url/
+eshell/
+transient/
+tree-sitter/
+tramp
+bookmarks
+places
+recentf
+savehist
+history
+network-security.data
+
+# Lockfiles, backups, and temporary files
+*~
+\#*\#
+.#*
+*.tmp
+
+# Credentials and secrets
+.authinfo
+.authinfo.gpg
+.netrc
+.env
